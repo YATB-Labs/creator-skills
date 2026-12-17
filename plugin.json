@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "yatb-stack",
+  "version": "0.1.0",
+  "description": "YATB skills for Codex, ChatGPT, Cursor, and agy. Skills live in skills/.",
+  "author": {
+    "name": "YATB",
+    "url": "https://github.com/YATB-Labs"
+  },
+  "homepage": "https://github.com/YATB-Labs/yatb-stack",
+  "repository": "https://github.com/YATB-Labs/yatb-stack"
+}
