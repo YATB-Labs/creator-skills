@@ -1,0 +1,12 @@
+{
+  "name": "yatb-stack",
+  "displayName": "YATB Stack",
+  "version": "0.1.0",
+  "description": "YATB skills for Claude Code, Codex, ChatGPT, Cursor, agy, and Gemini CLI.",
+  "author": {
+    "name": "YATB",
+    "url": "https://github.com/YATB-Labs"
+  },
+  "homepage": "https://github.com/YATB-Labs/yatb-stack",
+  "repository": "https://github.com/YATB-Labs/yatb-stack"
+}

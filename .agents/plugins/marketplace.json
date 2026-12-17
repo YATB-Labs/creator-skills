@@ -1,0 +1,20 @@
+{
+  "name": "yatb-stack",
+  "interface": {
+    "displayName": "YATB Stack"
+  },
+  "plugins": [
+    {
+      "name": "yatb-stack",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

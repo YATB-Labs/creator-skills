@@ -1,0 +1,16 @@
+{
+  "name": "yatb-stack",
+  "description": "YATB skills and plugins for Claude Code and other agent hosts.",
+  "version": "0.1.0",
+  "owner": {
+    "name": "YATB",
+    "url": "https://github.com/YATB-Labs"
+  },
+  "plugins": [
+    {
+      "name": "yatb-stack",
+      "source": "./",
+      "description": "YATB skills, starting with write-a-hook."
+    }
+  ]
+}
