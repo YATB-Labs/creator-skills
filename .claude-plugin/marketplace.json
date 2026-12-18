@@ -1,7 +1,7 @@
 {
   "name": "yatb-stack",
   "description": "YATB skills and plugins for Claude Code and other agent hosts.",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "owner": {
     "name": "YATB",
     "url": "https://github.com/YATB-Labs"
