@@ -23,6 +23,8 @@ Interactive brainstorming. The user usually gives a **video description** or a *
 
 ### 1. Five-step upgrade
 
+Private build path — run it yourself, then show only the **final** hook. Do not walk the user through steps 1–4.
+
 Build in order. Each step adds one thing to the step before it.
 
 1. **Topic.** State the bare topic.
@@ -36,7 +38,7 @@ Build in order. Each step adds one thing to the step before it.
 5. **Timeframe.** Make the outcome specific, with a number and a timeframe.
    - Example: "If you want your first 10,000 views in 10 days, avoid these 5 mistakes."
 
-Template: **If you want [specific outcome with a number] in [timeframe], [N steps / avoid these N mistakes].**
+Present only step 5. Template: **If you want [specific outcome with a number] in [timeframe], [N steps / avoid these N mistakes].**
 
 ### 2. Specificity — three levers for strangers
 
