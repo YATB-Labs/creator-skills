@@ -4,7 +4,7 @@ YATB (Your Average Tech Bro) public skills for Claude Code, Codex, ChatGPT, Curs
 
 ## Skills
 
-- **write-a-hook** — spoken or text hooks for short-form or long-form video scripts (five upgrades, then a true-to-video template).
+- **write-a-hook** — brainstorm, write, or improve spoken, text, or visual hooks for short-form or long-form videos (five-step upgrade, specificity levers, Lego structure, extreme-to-balanced dial-back; 5–6 true-to-video variations).
 
 ## Install
 

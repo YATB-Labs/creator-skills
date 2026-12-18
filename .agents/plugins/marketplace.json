@@ -1,5 +1,6 @@
 {
   "name": "yatb-stack",
+  "version": "0.2.0",
   "interface": {
     "displayName": "YATB Stack"
   },
