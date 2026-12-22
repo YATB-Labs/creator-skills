@@ -1,12 +1,12 @@
 {
-  "name": "yatb-stack",
-  "version": "0.3.0",
+  "name": "creator-skills",
+  "version": "0.4.0",
   "interface": {
-    "displayName": "YATB Stack"
+    "displayName": "Creator Skills"
   },
   "plugins": [
     {
-      "name": "yatb-stack",
+      "name": "creator-skills",
       "source": {
         "source": "local",
         "path": "./"

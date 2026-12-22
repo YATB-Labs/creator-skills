@@ -1,4 +1,4 @@
-# YATB Stack
+# Creator Skills
 
 YATB (Your Average Tech Bro) skills for Gemini CLI.
 
